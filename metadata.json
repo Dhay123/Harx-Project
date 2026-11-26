@@ -1,0 +1,6 @@
+{
+  "name": "Harx",
+  "description": "Smart home automation, electrical control panels, industrial supplies, and certified design and installation engineering in Nigeria.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
